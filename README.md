@@ -1,67 +1,76 @@
 # Yeti Non-Plastic Lids Research
 
-**Open problem:** Find or design a functional non-plastic (stainless steel, ceramic, titanium, glass, wood, etc.) lid for Yeti Rambler tumblers that avoids plastic contact with hot liquids. Focus on 30 oz, but covers original-style 20 oz as well.
+**Open problem:** Find or design a working non-plastic lid (stainless, titanium, ceramic, glass, wood, etc.) for YETI Rambler tumblers that keeps plastic away from hot drinks. Focus on the 30 oz, with notes for the original-style 20 oz.
 
-**User goal:** Replace plastic MagSlider/Straw lids on existing Yeti cups due to concerns about leaching from cheap plastics with hot liquids. Prefer medical-grade or high-grade stainless, ceramic, or other inert materials. Silicone gasket is acceptable. Does not want to switch vessels if possible.
+**User goal:** Replace the plastic MagSlider/Straw lids on existing YETIs because of concerns about plastics leaching into hot coffee. Prefer high-grade stainless (316 ideal), titanium or ceramic. Silicone is acceptable. Would rather keep the existing cups.
 
-## Key Findings (as of Dec 2026)
+> ⚠️ **Do not use the YETI Cocktail Shaker Lid for hot drinks.** YETI says it's for cold drinks only: hot liquid builds pressure that can make the cap leak or eject, which is a scald hazard. It also doesn't fit the 30 oz. It is **not** a coffee solution.
 
-### Official Yeti Options
-- **Cocktail Shaker Lid**: Real 18/8 kitchen-grade stainless steel. Leak-resistant, with twist cap and strainer. Compatible **only** with:
-  - 20 oz Tumbler
-  - 20 oz Stackable Cup
-  - 10 oz Lowball
-  - 10 oz Stackable Mug
-  - 16 oz Stackable Pint
-  - 24 oz Mug
-  - 25 oz Straw Mug
-  - **Does NOT fit 30 oz Tumbler**
-- All 30 oz lids (MagSlider, Large Straw Lid) are plastic/Tritan with silicone gasket.
-- Stronghold Lid (for 30 oz Travel Mug) is plastic and uses a different threaded rim — not compatible with standard press-fit 30 oz Tumbler.
-- Yeti body is 18/8 (304) stainless steel. No 316L "medical-grade" lids from Yeti.
+## TL;DR (Dec 2026)
 
-### Third-Party Options
-- **No functional stainless steel, ceramic, titanium, or glass drinking lids** exist that properly press-fit and seal on a 30 oz Yeti Rambler rim (~4" outer / ~3.7" inner diameter).
-- Every Amazon/Walmart "30 oz Yeti replacement lid" is plastic (AS, Tritan, ABS, etc.) with silicone ring. Titles mentioning "stainless steel" refer to the tumbler, not the lid.
-- Universal stainless steel dust covers exist (e.g., uxcell, Bigwinyep, OUNONA ~3.7" or 4" metal mug lids). These are simple flat/domed covers for glasses or regular mugs. They may loosely sit on a 30 oz Yeti mouth but:
-  - Do not seal
-  - Have no sip opening or slider
-  - Not designed for insulated tumbler use or drinking on the go
+| Use case | Best option | What touches the coffee | Details |
+|---|---|---|---|
+| Hot coffee on the go, 30 oz, **today** | 100 % silicone stretch lid (e.g. O-Sip XL, fits 2.75–4.00") | Steel + silicone | [docs/01](docs/01-silicone-lids.md) |
+| Hot coffee at a desk | Flat silicone suction cover, or a loose ~4.1"+ steel cover | Steel (+ silicone) | [docs/01](docs/01-silicone-lids.md) |
+| A real metal lid that seals | **Machined 316 lid + silicone O-ring** (design, calculator and CAD included) | Steel + silicone O-ring | [docs/02](docs/02-custom-metal-lid.md) |
+| Cheapest DIY metal version | Stainless dust cover + food-grade silicone band, drilled sip hole and vent | Steel + silicone | [docs/03 §E](docs/03-fabrication-alternatives.md) |
+| Lighter or "highest grade" | Same design in Grade 2 titanium | Titanium + silicone | [docs/03 §B](docs/03-fabrication-alternatives.md) |
+| Cold drinks, 20 oz | YETI Cocktail Shaker Lid (18/8 steel) | Steel | below |
+| Willing to change cups | Titanium tumbler + silicone lid | Titanium + silicone | [docs/05](docs/05-alternative-vessels.md) |
 
-### Why the Gap Exists
-- Large press-fit rim on 30 oz makes a rigid metal lid harder/more expensive to seal reliably while including a usable drinking opening.
-- High demand for convenient plastic MagSlider-style lids has meant no commercial product has filled the non-plastic niche.
-- Engineering and cost barriers for a proper metal solution at this size.
+**Key idea:** YETI's own lid is a rigid body with a silicone gasket that seals against the inner wall of the mouth. A metal lid just swaps the body material. Nobody sells one because rigid metal can't seal against a formed-sheet rim by itself, and stainless on stainless galls. Letting **only silicone touch the cup** fixes both ([why, in detail](docs/02-custom-metal-lid.md#why-a-plain-metal-disc-cant-work)).
 
-### Rim Dimensions (approximate)
-- 30 oz Yeti Rambler Tumbler: ~4" outer lip diameter, ~3.7" inner.
-- 20 oz: smaller (~3.5").
+## Repo contents
+| Path | What it is |
+|---|---|
+| [docs/01-silicone-lids.md](docs/01-silicone-lids.md) | Silicone lid types, how they seal, buying checklist, break-in and care |
+| [docs/02-custom-metal-lid.md](docs/02-custom-metal-lid.md) | Full custom-lid design: why it works, specs, how to measure, how to get it made, troubleshooting |
+| [docs/03-fabrication-alternatives.md](docs/03-fabrication-alternatives.md) | 10 other ways to build it (titanium, double-wall, spun, retrofit, 3D-printed, ceramic, cast silicone…) compared |
+| [docs/04-plastic-and-silicone-safety.md](docs/04-plastic-and-silicone-safety.md) | What the Tritan, PP and silicone research actually says, and a contact-risk ranking |
+| [docs/05-alternative-vessels.md](docs/05-alternative-vessels.md) | Plastic-free vessels if switching is OK, plus a ruled-out list |
+| [tools/lid_calc.py](tools/lid_calc.py) | O-ring gland calculator: enter your measured mouth ID, get plug, groove and O-ring sizes and a squeeze check |
+| [cad/yeti30_lid.scad](cad/yeti30_lid.scad) | Parametric OpenSCAD model of the custom lid |
 
-### Alternative Materials Explored
-- **Ceramic**: Yeti has DuraSip ceramic-lined vessels (e.g., 10 oz Lowball), but lids remain plastic MagSlider. No ceramic lids that fit 30 oz.
-- **Titanium**: No compatible lids found.
-- **Glass / Wood**: No functional options found for the rim.
-- Highest practical steel grade available in official Yeti lid: 18/8 (304). No 316L options.
+Quick start for the custom lid:
+```bash
+python3 tools/lid_calc.py --bore 3.73        # replace 3.73 with YOUR caliper reading
+# copy the output into cad/yeti30_lid.scad, render, export STEP/STL
+```
 
-## Practical Current Workarounds
-1. Use the official stainless Cocktail Shaker Lid on a 20 oz Yeti (best real steel option).
-2. Use a simple ~4" stainless dust cover on 30 oz if only needing to keep debris out (drink open or carefully).
-3. Switch to a different vessel that ships with a steel or ceramic lid if avoiding plastic contact is the top priority.
+## Key findings
 
-## Open Questions / Call for Collaboration
-- Can a custom 3D-printed metal or hybrid lid be designed that seals on the 30 oz press-fit rim?
-- Are there any small manufacturers or Etsy/custom shops making metal lids for this size?
-- Material science / safety data on Tritan/MagSlider plastic with prolonged hot liquid exposure.
-- Suggestions for highest-grade alternative vessels that keep insulation while offering non-plastic lids.
+### Official YETI options
+- **Cocktail Shaker Lid:** 18/8 (304) stainless, double-wall, leak-resistant, twist cap and strainer. **Cold drinks only**, and YETI recommends it for pouring rather than drinking. Fits the 20 oz Tumbler, 20 oz Stackable Cup, 10 oz Lowball, 10 oz Stackable Mug, 16 oz Stackable Pint, 24 oz Mug and 25 oz Straw Mug. **Not the 30 oz.**
+- **30 oz MagSlider / Slider lid:** YETI lists MagSlider lids as polypropylene #5 and Eastman Tritan. The 30 oz slider lid is Tritan with a silicone gasket. Not leakproof.
+- **Stronghold Lid** (30 oz Travel Mug): Tritan, threaded rim. Doesn't fit the press-fit 30 oz Tumbler.
+- YETI bodies are 18/8 (304). YETI makes no 316 lids.
 
-## Research Sources
-Searches performed Dec 2026 across Yeti.com, Amazon, Dick's Sporting Goods, REI, and general web:
-- Official Yeti Cocktail Shaker Lid product pages and compatibility guides.
-- Lid compatibility chart on Yeti.com.
-- Multiple third-party 30 oz replacement lid listings (all plastic).
-- Universal stainless steel mug cover products.
-- Dimension specs for 30 oz Rambler (height ~7.875", mouth width 4").
+### Third-party options
+- **Silicone stretch lids work** on the 30 oz and are rated for hot drinks. Many "silicone" tumbler lid listings are really plastic with a silicone ring, so check for "100 % silicone."
+- **No rigid metal, ceramic, titanium or glass drinking lid** that press-fits and seals on the 30 oz rim was found. Every "30 oz Yeti replacement lid" is plastic (AS, Tritan, ABS, PP). "Stainless steel" in the title means the tumbler.
+- **Stainless dust covers** (~3.7–4.3") sit on top. They keep heat in, but don't seal and have no sip opening.
 
-**Repo purpose:** Share this research so other AIs, makers, or engineers can propose solutions, designs, or new product finds. PRs and issues welcome.
+### Rim dimensions (approximate, **measure your own**)
+- 30 oz Rambler: ~3.92–4.0" lip OD, ~3.73" mouth ID (per one lid seller), ~7.875" tall.
+- 20 oz: ~3.4–3.5" mouth.
+
+## Open questions / call for collaboration
+- Fit-test results for `cad/yeti30_lid.scad` on real cups (post your caliper readings and which O-ring worked).
+- Anyone with a lathe: a 316 or titanium prototype with photos.
+- Small makers or Etsy shops making metal lids for this rim (none found yet; "custom Yeti lids" there are plastic).
+- Independent leaching data for Tritan or PP under realistic hot-coffee conditions (~70–85 °C, repeated dishwasher cycles).
+- The SilverAnt titanium tumbler's lid material, and whether the Elemental ceramic-lid tumbler has plastic in contact with the drink.
+
+## Sources
+Searches done Dec 2026 across yeti.com (product pages, Cocktail Shaker FAQ, manufacturing FAQ), REI, Academy, Ace, Dick's, Walmart, Amazon, Etsy and eBay listings, Klean Kanteen, Pura and Grove product pages, and technical references:
+- Bittner GD et al., *Environ Health* 2014;13:103 and 13:41 (estrogenic activity from BPA-free resins, including Tritan).
+- Eastman Tritan estrogenic/androgenic activity literature (TRS-4148, TRS-274; *Food Chem Toxicol* vol. 50, 2012).
+- 21 CFR 177.2600, "Rubber articles intended for repeated use" (eCFR).
+- Parker O-Ring Handbook (static male gland design); Marco Rubber and Apple Rubber gland design guides (squeeze, stretch, fill, surface finish).
+- Galling guidance: ASSDA Technical FAQ 5, Fastenal, The Fabricator.
+- Silicone siloxane migration: *Journal of Hazardous Materials* bakeware study (2025) and Food Packaging Forum review.
+- Smooth-On food-safe silicone list and processing bulletin.
+
+**Repo purpose:** share this research so other AIs, makers or engineers can propose solutions, designs or new product finds. PRs and issues welcome.
 
 Last updated: December 2, 2026
