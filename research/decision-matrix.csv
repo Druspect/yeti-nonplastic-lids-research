@@ -1,0 +1,11 @@
+candidate,category,fit_status,hot_use_status,material_status,priority,next_action
+Just A Lid,ceramic retrofit,unverified,manufacturer coffee lid,stoneware and silicone,1,request compatibility test
+Elemental Artisan,ceramic retrofit,unverified,coffee lid,ceramic verify gasket,2,request dimensions and custom mold
+CNC 316L,custom,unmeasured,untested,certificate required,3,measure OEM rim
+JOCO,silicone retrofit,unverified,verify,verify entire lid,4,request dimensions
+Luxey,silicone retrofit,unverified,verify,verify entire lid,5,request dimensions
+YETI shaker,steel,not listed,prohibited,steel verify components,reject,cold only
+Spun steel,custom,unmeasured,untested,certificate required,later,quote after prototype
+Titanium,custom,unmeasured,untested,certificate required,later,quote after prototype
+Glass,custom,unmeasured,untested,verify composition,later,thermal shock assessment
+Wood,custom,unmeasured,untested,finish unknown,deprioritize,sanitation review
