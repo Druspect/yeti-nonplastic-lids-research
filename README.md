@@ -21,7 +21,7 @@
 - Yeti body is 18/8 (304) stainless steel. No 316L "medical-grade" lids from Yeti.
 
 ### Third-Party Options
-- **No functional stainless steel, ceramic, titanium, or glass drinking lids** exist that properly press-fit and seal on a 30 oz Yeti Rambler rim (~4" outer / ~3.7" inner diameter).
+- No functional stainless steel, ceramic, titanium, or glass drinking lids have been verified that properly press-fit and seal on a 30 oz Yeti Rambler rim (~4" outer / ~3.7" inner diameter).
 - Every Amazon/Walmart "30 oz Yeti replacement lid" is plastic (AS, Tritan, ABS, etc.) with silicone ring. Titles mentioning "stainless steel" refer to the tumbler, not the lid.
 - Universal stainless steel dust covers exist (e.g., uxcell, Bigwinyep, OUNONA ~3.7" or 4" metal mug lids). These are simple flat/domed covers for glasses or regular mugs. They may loosely sit on a 30 oz Yeti mouth but:
   - Do not seal
@@ -44,7 +44,7 @@
 - Highest practical steel grade available in official Yeti lid: 18/8 (304). No 316L options.
 
 ## Practical Current Workarounds
-1. Use the official stainless Cocktail Shaker Lid on a 20 oz Yeti (best real steel option).
+1. The official stainless Cocktail Shaker Lid fits some 20 oz vessels but is cold-only per YETI; do not use for hot liquids.
 2. Use a simple ~4" stainless dust cover on 30 oz if only needing to keep debris out (drink open or carefully).
 3. Switch to a different vessel that ships with a steel or ceramic lid if avoiding plastic contact is the top priority.
 
@@ -65,3 +65,11 @@ Searches performed Dec 2026 across Yeti.com, Amazon, Dick's Sporting Goods, REI,
 **Repo purpose:** Share this research so other AIs, makers, or engineers can propose solutions, designs, or new product finds. PRs and issues welcome.
 
 Last updated: December 2, 2026
+
+## Expanded research branch
+
+- [Commercial alternatives and evidence register](research/commercial-alternatives.md)
+- [Engineering concepts, measurements and validation](engineering/design-and-validation.md)
+- [Decision matrix and measurement worksheet](research/decision-matrix.csv)
+
+Current priorities: request a compatibility test from Just A Lid, ask Elemental about custom ceramic geometry, evaluate silicone-only alternatives separately, and measure the OEM interface for a CNC 316L prototype. No verified 30 oz hot-drink retrofit exists in our evidence set; that is not proof none exists. No manufacturer contacted, no quote obtained and no physical test completed. See the linked reports for source grades and safety restrictions.
